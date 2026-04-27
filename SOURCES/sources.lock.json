@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "passlib-1.7.4.tar.bz2",
+      "gost12": "c6bf87f061bf707d47f54d10c0744280a123681b6caf67c8650112bd91ae9e2e",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "passlib-1.7.4.tar.bz2",
+      "remote_url": "https://foss.heptapod.net/python-libs/passlib/-/archive/1.7.4/passlib-1.7.4.tar.bz2",
+      "sha256": "3164c30802afb7ae184636563b075b6a473cf876dfc8467c89adfb3356002462",
+      "size": 561417,
+      "token": "https://foss.heptapod.net/python-libs/passlib/-/archive/1.7.4/passlib-1.7.4.tar.bz2",
+      "wanted": "passlib-1.7.4.tar.bz2"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-passlib",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.7.4-1",
+    "name": "python3-passlib",
+    "release": "1",
+    "version": "1.7.4"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-passlib.spec",
+    "gost12": "0d88646abc5499b86ce6642f6e7aa5f97f329274b08f43b351ec83c099cee33e",
+    "preprocessed_sha256": "f6f63516eae41e229d9d139a930963d5ee49592c4f130134f12367a6dd8ed830",
+    "sha256": "18bad1360684bc31d4542edd61286b636a87a19845b6c2f339f427ccbf82bd41"
+  }
+}

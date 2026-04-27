@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "python3-passlib",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.7.4-1",
+        "old": "1.7.4-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "python3-passlib",
+        "old": "python3-passlib"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.7.4",
+        "old": "1.7.4"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "passlib-1.7.4.tar.bz2"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "18bad1360684bc31d4542edd61286b636a87a19845b6c2f339f427ccbf82bd41",
+      "exists_in_core": true,
+      "new_sha256": "18bad1360684bc31d4542edd61286b636a87a19845b6c2f339f427ccbf82bd41",
+      "old_lock_sha256": "18bad1360684bc31d4542edd61286b636a87a19845b6c2f339f427ccbf82bd41"
+    },
+    "spec_file": "python3-passlib.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "python3-passlib",
+  "run_id": "20260427T175349Z"
+}

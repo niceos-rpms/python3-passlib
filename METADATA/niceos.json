@@ -1,0 +1,91 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-passlib:python3-passlib:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {},
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/passlib@1.7.4",
+    "purl_rpm": "pkg:rpm/python3-passlib@1.7.4-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "passlib",
+      "version": "1.7.4"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "6729fd664888d9cc4196dc45a7eed5d9c9ea08e1fdcf70e501aa366f1758bca1",
+  "metadata_format": 2,
+  "package_dir": "python3-passlib",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-passlib.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "passlib-1.7.4.tar.bz2",
+        "gost12": "c6bf87f061bf707d47f54d10c0744280a123681b6caf67c8650112bd91ae9e2e",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "passlib-1.7.4.tar.bz2",
+        "remote_url": "https://foss.heptapod.net/python-libs/passlib/-/archive/1.7.4/passlib-1.7.4.tar.bz2",
+        "sha256": "3164c30802afb7ae184636563b075b6a473cf876dfc8467c89adfb3356002462",
+        "size": 561417,
+        "token": "https://foss.heptapod.net/python-libs/passlib/-/archive/1.7.4/passlib-1.7.4.tar.bz2",
+        "wanted": "passlib-1.7.4.tar.bz2"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.7.4-1",
+    "gost12": "0d88646abc5499b86ce6642f6e7aa5f97f329274b08f43b351ec83c099cee33e",
+    "license": "BSD-3-Clause AND Beerware AND UnixCrypt AND ISC",
+    "name_tag": "python3-passlib",
+    "preprocessed_sha256": "f6f63516eae41e229d9d139a930963d5ee49592c4f130134f12367a6dd8ed830",
+    "release": "1",
+    "sha256": "18bad1360684bc31d4542edd61286b636a87a19845b6c2f339f427ccbf82bd41",
+    "summary": "Universal password hashing library for Python",
+    "url": "https://foss.heptapod.net/python-libs/passlib",
+    "version": "1.7.4"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "foss.heptapod.net"
+    ]
+  }
+}

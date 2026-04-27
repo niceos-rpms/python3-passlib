@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://foss.heptapod.net/python-libs/passlib"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause AND Beerware AND UnixCrypt AND ISC"
+          }
+        }
+      ],
+      "name": "python3-passlib",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-passlib"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.7.4-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "18bad1360684bc31d4542edd61286b636a87a19845b6c2f339f427ccbf82bd41"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "6729fd664888d9cc4196dc45a7eed5d9c9ea08e1fdcf70e501aa366f1758bca1"
+        }
+      ],
+      "purl": "pkg:rpm/python3-passlib@1.7.4-1",
+      "type": "library",
+      "version": "1.7.4-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3164c30802afb7ae184636563b075b6a473cf876dfc8467c89adfb3356002462"
+        }
+      ],
+      "name": "passlib-1.7.4.tar.bz2",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://foss.heptapod.net/python-libs/passlib/-/archive/1.7.4/passlib-1.7.4.tar.bz2"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "passlib-1.7.4.tar.bz2"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "passlib",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-passlib"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-passlib"
+        }
+      ],
+      "purl": "pkg:pypi/passlib@1.7.4",
+      "type": "library",
+      "version": "1.7.4"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://foss.heptapod.net/python-libs/passlib"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause AND Beerware AND UnixCrypt AND ISC"
+          }
+        }
+      ],
+      "name": "python3-passlib",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-passlib"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.7.4-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "18bad1360684bc31d4542edd61286b636a87a19845b6c2f339f427ccbf82bd41"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "6729fd664888d9cc4196dc45a7eed5d9c9ea08e1fdcf70e501aa366f1758bca1"
+        }
+      ],
+      "purl": "pkg:rpm/python3-passlib@1.7.4-1",
+      "type": "library",
+      "version": "1.7.4-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
